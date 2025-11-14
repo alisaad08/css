@@ -1,0 +1,28 @@
+
+.div{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+.div1{
+    width: 300px;
+    height: auto;
+    border: 10px;
+    border-radius: 20px;
+    background-color: whitesmoke;
+    color: rgb(228, 215, 215);
+
+}
+.div1__img{
+    width: 300px;
+    height: 150PX;
+
+}
+.div1__h2{
+    color: blue;
+    padding: 10px;
+}
+.div1__paragref{
+    color: black;
+    padding: 8px;
+}
